@@ -1,0 +1,4 @@
+{"case_id": "S01", "query": "图1.1", "chapter": 1, "chunk_type": "visual_asset", "top_k": 3, "expected_chunk_id": "ch1_p04-04_visual_asset_0011", "expected_asset_no": "图1.1", "expected_printed_pages": [4], "expect_empty": false}
+{"case_id": "S02", "query": "图1.10", "chapter": 1, "chunk_type": "visual_asset", "top_k": 3, "expected_chunk_id": "ch1_p24-24_visual_asset_0064", "expected_asset_no": "图1.10", "expected_printed_pages": [24], "expect_empty": false}
+{"case_id": "S03", "query": "表2.1", "chapter": 2, "chunk_type": "visual_asset", "top_k": 3, "expected_chunk_id": "ch2_p43-43_visual_asset_0112", "expected_asset_no": "表2.1", "expected_printed_pages": [43], "expect_empty": false}
+{"case_id": "S04", "query": "图1.99", "chapter": 1, "chunk_type": "visual_asset", "top_k": 3, "expected_chunk_id": null, "expected_asset_no": null, "expected_printed_pages": [], "expect_empty": true}

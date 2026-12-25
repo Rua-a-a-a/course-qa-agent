@@ -1,0 +1,26 @@
+# Default deny: never send .env, models, data, .venv, node_modules or reports.
+**
+!app/
+!app/**
+!scripts/
+!scripts/**
+!evaluation/
+!evaluation/datasets/
+!evaluation/datasets/**
+!frontend/
+!frontend/src/
+!frontend/src/**
+!frontend/package.json
+!frontend/package-lock.json
+!frontend/index.html
+!frontend/vite.config.js
+!requirements.txt
+!requirements-docker.txt
+!deploy/
+!deploy/**
+**/__pycache__
+**/__pycache__/**
+**/*.pyc
+**/.env*
+**/*.db
+**/*.sqlite*

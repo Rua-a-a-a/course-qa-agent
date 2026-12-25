@@ -1,0 +1,12 @@
+{"case_id": "NEW01", "retrieval_query": "自然语言规格说明书有哪些缺点？", "required_chunk_ids": ["ch4_p75-76_body_text_0210"], "expected_chapters": [4]}
+{"case_id": "NEW02", "retrieval_query": "有穷状态机的五元组各元素分别表示什么？", "required_chunk_ids": ["ch4_p79-79_body_text_0217"], "expected_chapters": [4]}
+{"case_id": "NEW03", "retrieval_query": "Petri网的形式结构是什么？", "required_chunk_ids": ["ch4_p83-84_body_text_0227"], "expected_chapters": [4]}
+{"case_id": "NEW04", "retrieval_query": "Z语言的状态模式由哪些部分构成？", "required_chunk_ids": ["ch4_p85-86_body_text_0235"], "expected_chapters": [4]}
+{"case_id": "NEW05", "retrieval_query": "模块独立性主要用哪些指标来衡量？", "required_chunk_ids": ["ch5_p97-97_body_text_0254", "ch5_p98-98_body_text_0255", "ch5_p99-99_body_text_0256"], "expected_chapters": [5]}
+{"case_id": "NEW06", "retrieval_query": "为什么模块数量存在一个最适当的值？", "required_chunk_ids": ["ch5_p95-95_body_text_0250"], "expected_chapters": [5]}
+{"case_id": "NEW07", "retrieval_query": "变换流和事务流的区别是什么？", "required_chunk_ids": ["ch5_p104-105_body_text_0269"], "expected_chapters": [5]}
+{"case_id": "NEW08", "retrieval_query": "Halstead方法如何预测程序长度和错误数？", "required_chunk_ids": ["ch6_p139-140_body_text_0341"], "expected_chapters": [6]}
+{"case_id": "NEW09", "retrieval_query": "人机界面设计需要考虑哪四个设计问题？", "required_chunk_ids": ["ch6_p119-120_body_text_0299", "ch6_p120-121_body_text_0301"], "expected_chapters": [6]}
+{"case_id": "NEW10", "retrieval_query": "判定表由哪四个部分构成？", "required_chunk_ids": ["ch6_p127-127_body_text_0315"], "expected_chapters": [6]}
+{"case_id": "NEW11", "retrieval_query": "Jackson结构程序设计方法的五个步骤是什么？", "required_chunk_ids": ["ch6_p132-132_body_text_0329"], "expected_chapters": [6]}
+{"case_id": "NEW12", "retrieval_query": "McCabe环形复杂度有哪三种计算方法？", "required_chunk_ids": ["ch6_p137-137_body_text_0338"], "expected_chapters": [6]}
